@@ -1,2 +1,3 @@
-## Important Pages
+## Index
 * [[Home|fuzz-wiki]]
+* [[Namespaces|namespaces]]
