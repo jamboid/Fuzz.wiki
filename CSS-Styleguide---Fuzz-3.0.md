@@ -1,5 +1,3 @@
-# CSS Coding Styleguide - Fuzz 3.0
-
 ## Introduction
 This is a guide to correctly formatting Sass-CSS documents.
 
