@@ -1,4 +1,4 @@
 ## Index
-* [[Home|fuzz-wiki]]
+* [[Introduction|fuzz-wiki]]
 * [[Namespaces|namespaces]]
 * [[CSS Styleguide|css-styleguide]]
