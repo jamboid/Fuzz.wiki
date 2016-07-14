@@ -9,3 +9,4 @@ The framework separates presentational concerns into different hierarchical laye
 
 ## Index
 1. [[Fuzz Namespaces|fuzz-namespaces]]
+2. [[Fuzz CSS Styleguide|fuzz-css-styleguide]]
