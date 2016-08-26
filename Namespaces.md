@@ -1,5 +1,7 @@
 ## Introduction to Fuzz Namespaces
 
+Namespaces are the principle way in which Fuzz adds structure to a webpage's HTML and CSS. They add clarity to the code when you are reading it, and modularity when creating page structures and components.
+
 Fuzz namespaces are signified by a two-letter-plus-underscore prefix attached to a container, component or element's class name.
 
 ## Layout Namespaces
